@@ -1,0 +1,421 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>KUPPET Mombasa Branch | Service · Justice · Integrity</title>
+  <meta name="description" content="KUPPET Mombasa Branch: representing post-primary teachers across Mombasa County. Membership registration, member support, the Burial & Benevolent Fund and branch news.">
+  <link rel="icon" href="assets/logo.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,700;0,9..144,900;1,9..144,500&family=Manrope:wght@400;500;600;700&family=Oswald:wght@500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Background colour fields behind the glass -->
+  <div class="bg" aria-hidden="true">
+    <span class="blob blob-green"></span>
+    <span class="blob blob-tan"></span>
+    <span class="blob blob-cream"></span>
+    <span class="blob blob-green-2"></span>
+  </div>
+
+  <div class="topstrip" id="top">
+    <span><b>Official branch</b> of the Kenya Union of Post Primary Education Teachers</span>
+    <a href="https://kuppet-kenya.org/" target="_blank" rel="noopener">KUPPET national website ↗</a>
+  </div>
+
+  <header class="nav glass">
+    <a class="brand" href="#top" aria-label="KUPPET Mombasa home">
+      <span class="brand-logo"><img src="assets/logo.jpg" alt="KUPPET logo"></span>
+      <span class="brand-text">
+        <strong>KUPPET</strong>
+        <em>Mombasa Branch</em>
+      </span>
+    </a>
+    <button class="nav-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="nav-links">
+      <span></span><span></span><span></span>
+    </button>
+    <nav id="nav-links" class="nav-links">
+      <a href="#officials">Officials</a>
+      <a href="#news" data-news-link hidden>News</a>
+      <a href="#events">Events</a>
+      <a href="#bbf">BBF</a>
+      <a href="#help">Get help</a>
+      <a href="#resources">Resources</a>
+      <a href="#contact">Contact</a>
+      <button class="btn btn-primary btn-sm" data-open-register>Join KUPPET</button>
+    </nav>
+  </header>
+
+  <main>
+    <!-- HERO: photo slideshow (photos listed in data.js → HERO_PHOTOS) -->
+    <section class="hero" id="home" aria-label="Welcome">
+      <div class="hero-slides" id="hero-slides" aria-hidden="true"></div>
+      <div class="hero-shade" aria-hidden="true"></div>
+      <div class="hero-inner">
+        <div class="hero-glass">
+          <p class="eyebrow">Kenya Union of Post Primary Education Teachers</p>
+          <h1>
+            <span class="h1-serif">Standing together</span>
+            <span class="h1-italic">for every teacher</span>
+            <span class="h1-condensed">in Mombasa County</span>
+          </h1>
+          <p class="lead">The Mombasa Branch represents post-primary teachers and trainers in secondary schools, junior schools and tertiary institutions across the county's six sub-counties.</p>
+          <div class="hero-actions">
+            <button class="btn btn-primary" data-open-register>Register as a new member</button>
+            <a class="btn btn-ghost" href="#help">Get help</a>
+          </div>
+          <div class="hero-motto">
+            <img src="assets/logo.jpg" alt="KUPPET emblem">
+            <span>Service <i>·</i> Justice <i>·</i> Integrity</span>
+          </div>
+        </div>
+      </div>
+      <div class="hero-foot">
+        <p class="hero-caption" id="hero-caption"></p>
+        <div class="hero-dots" id="hero-dots"></div>
+      </div>
+    </section>
+
+    <!-- SERVICES: what members get (data.js → SERVICES) -->
+    <section class="band band-dark services-band" aria-label="What the branch does for members">
+      <div class="services" id="services"></div>
+    </section>
+
+    <!-- STATS -->
+    <section class="stats" id="stats" aria-label="Branch at a glance"></section>
+
+    <!-- ABOUT -->
+    <section class="section about" id="about">
+      <div class="section-head">
+        <p class="eyebrow">Our foundation</p>
+        <h2>Built on <em>unity</em>, advocacy and excellence</h2>
+      </div>
+      <div class="about-grid">
+        <article class="glass panel"><h3>Vision</h3><p id="about-vision"></p></article>
+        <article class="glass panel"><h3>Mission</h3><p id="about-mission"></p></article>
+        <article class="glass panel"><h3>Core values</h3><p id="about-values"></p><ul class="values-list" id="about-values-list"></ul></article>
+      </div>
+
+      <div class="structure" id="structure">
+        <div class="structure-head">
+          <p class="eyebrow">How the branch is run</p>
+          <h3>From the national conference to <em>your branch</em></h3>
+          <p class="section-sub">KUPPET Mombasa works under the KUPPET Constitution. Every branch decision on discipline, industrial action and money must follow national policy.</p>
+        </div>
+        <div class="tiers">
+          <div class="tier glass"><span class="tier-label">National</span><div class="tier-items" id="tier-national"></div></div>
+          <div class="tier glass"><span class="tier-label">Region</span><div class="tier-items" id="tier-region"></div></div>
+          <div class="tier glass tier-branch"><span class="tier-label">Branch</span><div class="tier-items" id="tier-branch"></div></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- MANDATES (dark band) -->
+    <section class="section band band-dark" id="what-we-do">
+      <div class="section-head">
+        <p class="eyebrow">What we do</p>
+        <h2>Three <em>mandates</em>, one union</h2>
+      </div>
+      <div class="mandates" id="mandates"></div>
+    </section>
+
+    <!-- MEMBERSHIP (data.js → MEMBERSHIP) -->
+    <section class="section membership" id="membership">
+      <div class="member-benefits">
+        <p class="eyebrow">Membership</p>
+        <h2>Why teachers <em>join</em> KUPPET</h2>
+        <ul class="ticks" id="member-benefits"></ul>
+      </div>
+      <aside class="member-card glass-strong">
+        <h3>Who can join</h3>
+        <p id="member-who"></p>
+        <h3>Membership fees</h3>
+        <div class="fees" id="member-fees"></div>
+        <button class="btn btn-primary btn-block" data-open-register>Register as a new member</button>
+        <p class="note">Takes two minutes. The branch office calls you to complete membership.</p>
+      </aside>
+    </section>
+
+    <!-- OFFICIALS -->
+    <section class="section" id="officials">
+      <div class="section-head">
+        <p class="eyebrow">Branch Executive Committee</p>
+        <h2>Our <em id="officials-count">14</em> elected officials</h2>
+        <p class="section-sub">Elected by members to lead the branch. Names and photos will be published here once confirmed.</p>
+      </div>
+      <div class="leaders-featured" id="leaders-featured"></div>
+      <div class="leaders-rest" id="leaders-rest"></div>
+    </section>
+
+    <!-- EVENTS -->
+    <section class="section" id="events">
+      <div class="section-head">
+        <p class="eyebrow">Branch calendar</p>
+        <h2>Events &amp; <em>gatherings</em></h2>
+        <p class="section-sub">Meetings, trainings and celebrations. Tap an event for full details and photos.</p>
+      </div>
+      <div class="tabs glass" role="tablist" aria-label="Filter events">
+        <button role="tab" class="tab is-active" data-filter="all" aria-selected="true">All</button>
+        <button role="tab" class="tab" data-filter="upcoming" aria-selected="false">Upcoming</button>
+        <button role="tab" class="tab" data-filter="past" aria-selected="false">Past</button>
+      </div>
+      <div class="events-grid" id="events-grid"></div>
+    </section>
+
+    <!-- GALLERY (albums from events + data.js → GALLERY_ALBUMS; hidden until photos exist) -->
+    <section class="section" id="gallery" hidden>
+      <div class="section-head">
+        <p class="eyebrow">Photo gallery</p>
+        <h2>Moments from the <em>branch</em></h2>
+        <p class="section-sub">Events, celebrations and official engagements. Tap an album to browse.</p>
+      </div>
+      <div class="albums" id="albums"></div>
+    </section>
+
+    <!-- NEWS (dark band; shown once the Apps Script link is set) -->
+    <section class="section band band-dark" id="news" hidden>
+      <div class="section-head news-head">
+        <div>
+          <p class="eyebrow">Education news</p>
+          <h2>The latest on <em>teachers</em> &amp; TSC</h2>
+          <p class="section-sub">Headlines about KUPPET, TSC, KNEC and education in Kenya, updated every hour.</p>
+        </div>
+        <button class="btn btn-ghost btn-sm" type="button" id="news-refresh">Refresh</button>
+      </div>
+      <div class="news-grid" id="news-grid"></div>
+      <p class="note news-note">Headlines and links come from Google News and open on the publishers' own sites. KUPPET Mombasa Branch is not responsible for their content.</p>
+    </section>
+
+    <!-- BBF -->
+    <section class="section" id="bbf">
+      <div class="section-head">
+        <p class="eyebrow">Burial &amp; Benevolent Fund</p>
+        <h2>Standing with members <em>in loss</em></h2>
+        <p class="section-sub"><span id="bbf-info"></span> <span id="bbf-period"></span></p>
+      </div>
+
+      <div class="bbf-rates" id="bbf-rates"></div>
+
+      <div class="glass panel bbf-empty" id="bbf-empty" hidden>
+        <h3>Expenditure register</h3>
+        <p>BBF expenditure reports will be published here once the branch releases them. Members can request the latest statement from the branch office.</p>
+      </div>
+
+      <div id="bbf-data">
+      <div class="bbf-summary">
+        <div class="bbf-card glass"><span class="bbf-k">Total paid out</span><span class="bbf-v" id="bbf-total">-</span></div>
+        <div class="bbf-card glass"><span class="bbf-k">Families supported</span><span class="bbf-v" id="bbf-cases">-</span></div>
+        <div class="bbf-card glass"><span class="bbf-k">Average per case</span><span class="bbf-v" id="bbf-avg">-</span></div>
+      </div>
+
+      <div class="bbf-layout">
+        <div class="glass panel">
+          <h3>By category</h3>
+          <div class="bbf-bars" id="bbf-bars"></div>
+        </div>
+        <div class="glass panel">
+          <h3>By month</h3>
+          <div class="bbf-months" id="bbf-months" role="img" aria-label="Monthly BBF expenditure"></div>
+        </div>
+      </div>
+
+      <div class="glass panel table-panel">
+        <div class="table-head">
+          <h3>Payment register</h3>
+          <label class="search">
+            <span class="sr-only">Search payments</span>
+            <input type="search" id="bbf-search" placeholder="Search sub-county, category or ref…">
+          </label>
+        </div>
+        <div class="table-wrap">
+          <table class="bbf-table">
+            <thead>
+              <tr><th>Date</th><th>Ref</th><th>Category</th><th>Sub-county</th><th class="num">Amount (KSh)</th></tr>
+            </thead>
+            <tbody id="bbf-tbody"></tbody>
+            <tfoot>
+              <tr><td colspan="4">Total shown</td><td class="num" id="bbf-foot">-</td></tr>
+            </tfoot>
+          </table>
+        </div>
+        <p class="note">Member names are withheld for privacy. Full statements are available to members at the branch office.</p>
+      </div>
+      </div>
+    </section>
+
+    <!-- GET HELP: online forms (data.js → HELP_FORMS, saved by forms.gs) -->
+    <section class="section" id="help">
+      <div class="section-head">
+        <p class="eyebrow">Get help</p>
+        <h2>We are here <em>for you</em></h2>
+        <p class="section-sub">Reach the branch without leaving school. Fill in a form and an official will contact you. You can also call or visit the branch office.</p>
+      </div>
+      <div class="help-grid" id="help-grid"></div>
+    </section>
+
+    <!-- RESOURCES -->
+    <section class="section" id="resources">
+      <div class="section-head">
+        <p class="eyebrow">Resources &amp; documents</p>
+        <h2>Know your <em>rights</em></h2>
+        <p class="section-sub">Key union documents every member should have read.</p>
+      </div>
+      <div class="resources" id="resources-grid"></div>
+    </section>
+
+    <!-- JOIN CTA -->
+    <section class="cta glass">
+      <div>
+        <h2>Not yet a <em>member?</em></h2>
+        <p>Join post-primary teachers across Mombasa County. Registration takes two minutes.</p>
+      </div>
+      <button class="btn btn-primary btn-lg" data-open-register>Register now</button>
+    </section>
+  </main>
+
+  <footer class="footer glass" id="contact">
+    <div class="foot-brand">
+      <img src="assets/logo.jpg" alt="">
+      <div>
+        <strong>KUPPET Mombasa Branch</strong>
+        <p>Service · Justice · Integrity</p>
+      </div>
+    </div>
+    <div class="foot-col">
+      <h4>Branch office</h4>
+      <p id="foot-location"></p>
+      <p>Mombasa County</p>
+      <p class="foot-hours" id="foot-hours"></p>
+    </div>
+    <div class="foot-col">
+      <h4>Reach us</h4>
+      <p>Phone: <span id="foot-phones"></span></p>
+      <p>Email: <a id="foot-email"></a></p>
+      <p><a id="foot-whatsapp" target="_blank" rel="noopener">WhatsApp us</a></p>
+    </div>
+    <div class="foot-col">
+      <h4>KUPPET national</h4>
+      <p>Kenya Union of Post Primary Education Teachers, Nairobi</p>
+      <p><a href="https://kuppet-kenya.org/" target="_blank" rel="noopener">kuppet-kenya.org ↗</a></p>
+    </div>
+    <p class="copyright"><span>© <span id="year"></span> KUPPET Mombasa Branch</span><span class="credit">Powered by <strong>CALTRONIX TECH &amp; ICT SOL.</strong></span></p>
+  </footer>
+
+  <!-- REGISTRATION MODAL -->
+  <dialog class="modal" id="register-modal" aria-labelledby="register-title">
+    <form class="modal-card glass-strong" id="register-form" novalidate>
+      <button type="button" class="modal-close" data-close aria-label="Close">×</button>
+      <p class="eyebrow">New member</p>
+      <h2 id="register-title">Register with <em>KUPPET Mombasa</em></h2>
+      <p class="modal-sub">Fields marked * are required.</p>
+
+      <div class="hp" aria-hidden="true">
+        <label>Leave this empty <input name="website" tabindex="-1" autocomplete="off"></label>
+      </div>
+      <div class="form-grid">
+        <label class="field span-2">
+          <span>Full name *</span>
+          <input name="fullName" autocomplete="name" required minlength="3" placeholder="As it appears on your TSC records">
+          <small class="err"></small>
+        </label>
+        <label class="field">
+          <span>TSC number *</span>
+          <input name="tscNo" inputmode="numeric" required pattern="\d{5,8}" placeholder="e.g. 123456">
+          <small class="err"></small>
+        </label>
+        <label class="field">
+          <span>Phone number *</span>
+          <input name="phone" type="tel" autocomplete="tel" required placeholder="07XX XXX XXX">
+          <small class="err"></small>
+        </label>
+        <label class="field span-2">
+          <span>School you teach at *</span>
+          <input name="school" required minlength="3" placeholder="Name of your school">
+          <small class="err"></small>
+        </label>
+        <label class="field">
+          <span>Sub-county *</span>
+          <select name="subCounty" required>
+            <option value="">Choose sub-county</option>
+          </select>
+          <small class="err"></small>
+        </label>
+        <label class="field">
+          <span>Email (optional)</span>
+          <input name="email" type="email" autocomplete="email" placeholder="you@example.com">
+          <small class="err"></small>
+        </label>
+        <label class="check span-2">
+          <input type="checkbox" name="consent" required>
+          <span>I agree to KUPPET Mombasa Branch storing these details to process my membership.</span>
+        </label>
+        <small class="err span-2" data-for="consent"></small>
+      </div>
+
+      <p class="form-msg" id="form-msg" role="alert"></p>
+      <div class="modal-actions">
+        <button type="button" class="btn btn-glass" data-close>Cancel</button>
+        <button type="submit" class="btn btn-primary">Submit registration</button>
+      </div>
+    </form>
+
+    <div class="modal-card glass-strong success" id="register-success" hidden>
+      <div class="tick" aria-hidden="true">✓</div>
+      <h2>Karibu, <em id="success-name">member</em>!</h2>
+      <p>Your registration has been received. The branch office will contact you on <strong id="success-phone"></strong> to complete your membership.</p>
+      <button type="button" class="btn btn-primary" data-close>Done</button>
+    </div>
+  </dialog>
+
+  <!-- HELP FORM MODAL (one dialog, built from data.js → HELP_FORMS) -->
+  <dialog class="modal" id="help-modal" aria-labelledby="help-title">
+    <form class="modal-card glass-strong" id="help-form" novalidate>
+      <button type="button" class="modal-close" data-close aria-label="Close">×</button>
+      <p class="eyebrow" id="help-tag"></p>
+      <h2 id="help-title"></h2>
+      <p class="modal-sub" id="help-intro"></p>
+      <div class="hp" aria-hidden="true">
+        <label>Leave this empty <input name="website" tabindex="-1" autocomplete="off"></label>
+      </div>
+      <div class="form-grid" id="help-fields"></div>
+      <label class="check">
+        <input type="checkbox" name="consent">
+        <span>I agree to KUPPET Mombasa Branch keeping these details to deal with my request.</span>
+      </label>
+      <small class="err" data-for="help-consent"></small>
+      <p class="form-msg" id="help-msg" role="alert"></p>
+      <div class="modal-actions">
+        <button type="button" class="btn btn-glass" data-close>Cancel</button>
+        <button type="submit" class="btn btn-primary">Send</button>
+      </div>
+    </form>
+    <div class="modal-card glass-strong success" id="help-success" hidden>
+      <div class="tick" aria-hidden="true">✓</div>
+      <h2>Received, <em id="help-success-name">thank you</em></h2>
+      <p>An official will contact you on <strong id="help-success-phone"></strong>.</p>
+      <p class="ref-line">Your reference: <strong id="help-ref"></strong></p>
+      <p class="note">Keep this reference in case you need to follow up with the branch office.</p>
+      <button type="button" class="btn btn-primary" data-close>Done</button>
+    </div>
+  </dialog>
+
+  <!-- EVENT MODAL -->
+  <dialog class="modal" id="event-modal" aria-labelledby="event-title">
+    <div class="modal-card glass-strong event-detail">
+      <button type="button" class="modal-close" data-close aria-label="Close">×</button>
+      <div class="gallery" id="event-gallery"></div>
+      <div class="thumbs" id="event-thumbs"></div>
+      <p class="eyebrow" id="event-when"></p>
+      <h2 id="event-title"></h2>
+      <p class="event-venue" id="event-venue"></p>
+      <div class="event-body" id="event-body"></div>
+    </div>
+  </dialog>
+
+  <script src="data.js"></script>
+  <script src="script.js"></script>
+  <script src="assistant.js"></script>
+</body>
+</html>
