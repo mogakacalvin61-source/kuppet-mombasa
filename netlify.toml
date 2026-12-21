@@ -1,0 +1,5 @@
+# Netlify publishes only the site files from public/, so CLAUDE.md and
+# the Apps Script code in google-sheet/ are never served on the web.
+[build]
+  command = "rm -rf public && mkdir public && cp -r index.html styles.css script.js assistant.js data.js assets public/"
+  publish = "public"
