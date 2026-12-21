@@ -259,8 +259,8 @@ window.GALLERY_ALBUMS = [
 ];
 
 /* ---------- REGISTRATION ----------
-   Where new-member registrations are sent. Leave "" to keep
-   them in this browser only (for demonstration). Set to a
+   Where new-member registrations are sent. Leave "" and the form
+   tells people to contact the branch office instead. Set to a
    form endpoint (e.g. Formspree, Google Apps Script or the
    branch's own server) to receive them. */
 window.REGISTER_ENDPOINT = "";

@@ -552,16 +552,8 @@
   // text/plain (a JSON content type would be blocked by the browser).
   async function sendRegistration(data) {
     const url = window.REGISTER_ENDPOINT;
-    if (!url) {
-      // No endpoint set yet: keep it in this browser so the form can be tried out.
-      if (data.website) return { ok: true };
-      const key = "kuppetMombasaRegistrations";
-      const list = JSON.parse(localStorage.getItem(key) || "[]");
-      if (list.some((r) => r.tscNo === data.tscNo)) return { ok: false, error: "duplicate" };
-      list.push(data);
-      localStorage.setItem(key, JSON.stringify(list));
-      return { ok: true };
-    }
+    // No endpoint set yet: nothing would reach the branch, so say so instead of pretending.
+    if (!url) return { ok: false, error: "not_configured" };
     const appsScript = /script\.google(usercontent)?\.com/.test(url);
     const res = await fetch(url, {
       method: "POST",
@@ -612,6 +604,8 @@
           result.fields.forEach((f) => (f === "consent"
             ? ($('[data-for="consent"]', form).textContent = "Please tick to agree before submitting.")
             : RULES[f] && setError(f, RULES[f](form.elements[f].value) || "Please check this field.")));
+        } else if (result.error === "not_configured") {
+          msg.textContent = "Online registration is not switched on yet. " + officeLine();
         } else {
           msg.textContent = "The registration service is busy. Please try again in a minute.";
         }
