@@ -13,4 +13,4 @@ Separate from CM SMS (C:\Projects\cm-sms). Do not touch the CM SMS repo from her
 - Real union names and branding: never publish as an artifact or to any host; the owner/branch decides hosting.
 - Never put API keys in the site files.
 - Write code fresh; do not copy from other branch websites.
-- Not a git repository.
+- Git repo, private on GitHub: https://github.com/mogakacalvin61-source/kuppet-mombasa (branch main). Pushing is the owner's call.
