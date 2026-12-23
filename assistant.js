@@ -159,7 +159,7 @@
     const off = officialAnswer(q);
     if (off) return { text: off };
     if (has(q, "official", "leader", "committee", "executive board", "viongozi")) {
-      const named = OFFICIALS.filter((o) => o.name);
+      const named = OFFICIALS.filter((o) => o.featured && o.name);
       return { text: "The Branch Executive Committee has " + OFFICIALS.length + " elected positions" + (W.OFFICIALS_TERM ? " for the " + W.OFFICIALS_TERM + " term" : "") +
         (named.length ? ", led by " + named.slice(0, 3).map((o) => `**${o.name}** (${o.role})`).join(", ") + "." : ". The officials' names will be published here once confirmed.") + " See the Officials section.", action: "officials" };
     }

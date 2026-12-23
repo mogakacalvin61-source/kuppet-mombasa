@@ -88,7 +88,7 @@ window.STATS = [
 ];
 
 /* ---------- ELECTED OFFICIALS ----------
-   The 14 positions of the Branch Executive Committee. Names will be
+   The 14 positions of the Branch Executive Committee. Remaining names will be
    added once confirmed; until then each card shows "To be announced".
    name:  official's full name
    photo: image path, e.g. "assets/officials/firstname-lastname.jpg"
@@ -96,7 +96,7 @@ window.STATS = [
              phone, email and a short personal message */
 window.OFFICIALS_TERM = "";
 window.OFFICIALS = [
-  { role: "Executive Secretary", name: "", featured: true, photo: "", phone: "", email: "", message: "" },
+  { role: "Executive Secretary", name: "Shireku Edwin", featured: true, photo: "assets/officials/shireku-edwin.jpg", phone: "", email: "", message: "" },
   { role: "Chairperson",         name: "", featured: true, photo: "", phone: "", email: "", message: "" },
   { role: "Treasurer",           name: "", featured: true, photo: "", phone: "", email: "", message: "" },
   { role: "Vice Chairperson",              name: "", photo: "" },
@@ -105,7 +105,7 @@ window.OFFICIALS = [
   { role: "Secretary Secondary",           name: "", photo: "" },
   { role: "Secretary Tertiary",            name: "", photo: "" },
   { role: "Secretary Gender",              name: "", photo: "" },
-  { role: "Organising Secretary",          name: "", photo: "" },
+  { role: "Organising Secretary",          name: "Nelson Mandela", photo: "assets/officials/nelson-mandela.jpg" },
   { role: "1st Assistant Gender Secretary", name: "", photo: "" },
   { role: "2nd Assistant Gender Secretary (PWD)", name: "", photo: "" },
   { role: "3rd Assistant Gender Secretary (Youth)", name: "", photo: "" },
